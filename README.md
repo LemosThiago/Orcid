@@ -1,5 +1,7 @@
 # Thiago Jordão da Silva Lemos | NeuroLinkStation – NLS Biosciences
 
+<a href="https://static.wixstatic.com/media/a41a97_8519650eed7a478abe62730a4d9f040e~mv2.jpg"><img align="right" src="https://static.wixstatic.com/media/a41a97_8519650eed7a478abe62730a4d9f040e~mv2.jpg" alt="Thiago Jordão da Silva Lemos, biomédico e pesquisador da NeuroLinkStation" width="132" height="132"></a>
+
 Biomédico e pesquisador em São Paulo, Brasil. Este índice reúne registros públicos de software científico, preprints e artigos de Thiago Jordão da Silva Lemos.
 
 [ORCID 0000-0003-0042-3209](https://orcid.org/0000-0003-0042-3209) · [Currículo Lattes](https://lattes.cnpq.br/4190347952063593) · [NeuroLinkStation](https://www.neurolinkstation.com/)
